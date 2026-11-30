@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://varunkumar.dev/sitemap.xml
+Sitemap: https://varunkumar.dev/writing/sitemap-index.xml
